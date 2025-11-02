@@ -1,36 +1,92 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Oikos - AI Investment Agent
 
-## Getting Started
+A web application that provides investment insights using AI, going beyond generic financial data.
 
-First, run the development server:
+## What I Built
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Oikos is a Next.js application that uses OpenAI's GPT-4 to provide sophisticated investment analysis. The app consists of three main features:
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+1. **Ticker Insights**
+   - Enter a stock ticker to receive deep "why" insights about the company. You can compare two tickers and filter the data by a certain range.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+2. **Sector Analysis**
+   - Select from 11 major sectors (Technology, Healthcare, Financial Services, Energy, etc.) and get insights about top companies within each sector.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+3. **Investment Chat**
+   - Ask deeper questions about investments, markets, or strategies.
 
-## Learn More
+## 🛠️ Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- **Framework**: Next.js
+- **Language**: TypeScript
+- **AI Provider**: OpenAI GPT-4
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📦 Installation
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Prerequisites
 
-## Deploy on Vercel
+- Node.js 18+ installed
+- npm / yarn
+- OpenAI API key
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Setup Steps
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Clone the repository**
+   ```bash
+   git clone <repository-url>
+   cd oikos
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   # or
+   yarn install
+   ```
+
+3. **Set up environment variables**
+
+   Create a `.env.local` file in the root directoryenv.example .env.local
+
+   Then edit `.env.local` and add your OpenAI API key
+
+4. **Run the development server**
+   ```bash
+   npm run dev
+   # or
+   yarn dev
+   ```
+
+5. **Open your browser**
+
+   Navigate to [http://localhost:3000](http://localhost:3000)
+
+## 🔧 Issues Encountered and Solutions
+
+### 1. **OpenAI JSON Mode Compatibility**
+   - Initially had some issues with formatting properly the reponse from GPT. So, I added error handling for formatting specifically and edited the prompt to make sure the AI brings the proper format to the api.
+
+### 2. **Overall prompt design**
+   - Did some research on how to improve the prompting for a "deeper" analysis.
+
+### 3. **Unclear purpose of temperature**
+   - I needed clarification on what the temperature parameter does, and how I could change it to better suit my idea.
+
+## 🚧 What I Would Work On Next
+
+### 1. Add more context in general about industry trends and macroeconomic factors
+
+### 2. Implement a RAG chatbot to ground the responses in verified data
+
+### 3. Integrate a financial api like Yahoo Finance API to provide more context to the prompts
+
+### 4. Bring top companies from an external API
+
+### 5. Additional Features
+   - Save/bookmark favorite analyses / top companies
+   - Share analysis links
+   - Implement some sort of portfolio tracking
+
+### 5. User Experience Enhancements
+   - Add loading skeletons instead of simple text
+   - Mobile responsive design

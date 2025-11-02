@@ -1,0 +1,99 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 1.5rem;
+    background: var(--color-surface-1);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: 8px;
+    color: var(--color-text-primary);
+}
+
+.container h2 {
+    color: var(--color-text-primary);
+    margin-bottom: 1rem;
+}
+
+.sectorGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.sectorButton {
+    padding: 0.75rem;
+    border: 1px solid var(--color-border-subtle);
+    border-radius: 4px;
+    background: var(--color-surface-2);
+    color: var(--color-text-secondary);
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: 0.9rem;
+}
+
+.sectorButton:hover {
+    background: var(--color-surface-1);
+    border-color: var(--color-primary);
+    color: var(--color-text-primary);
+}
+
+.sectorButton.active {
+    background: var(--color-primary);
+    color: var(--color-text-on-primary);
+    border-color: var(--color-primary);
+    font-weight: 600;
+}
+
+.sectorButton.active:hover {
+    background: var(--color-primary-hover);
+}
+
+.loading {
+    text-align: center;
+    padding: 2rem;
+    color: var(--color-text-muted);
+}
+
+.companiesContainer {
+    flex: 1;
+    overflow-y: auto;
+}
+
+.companiesContainer h3 {
+    color: var(--color-text-primary);
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+
+.companiesList {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.companyCard {
+    padding: 1rem;
+    background: var(--color-surface-2);
+    border-radius: 4px;
+    border-left: 3px solid var(--color-primary);
+    transition: all 0.2s;
+    cursor: pointer;
+}
+
+.companyCard:hover {
+    background: var(--color-surface-1);
+    border-left-color: var(--color-primary-hover);
+}
+
+.companyHeader {
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+    color: var(--color-text-primary);
+}
+
+.companyInsight {
+    font-size: 0.9rem;
+    color: var(--color-text-secondary);
+    line-height: 1.5;
+}
